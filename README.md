@@ -24,7 +24,7 @@ A ideia é manter um currículo:
 
 ## Arquivos de currículo
 
-O projeto mantém **4 variantes** que devem permanecer sincronizadas:
+O projeto mantém **4 variantes generalistas**, sincronizadas entre si, e um **perfil Data Engineer** só em inglês. O perfil repete os mesmos fatos (contato, datas, empregadores, formação). Headline, summary, skills, bullets e a escolha de projetos são dele.
 
 | Arquivo | Descrição |
 |---------|-----------|
@@ -32,8 +32,10 @@ O projeto mantém **4 variantes** que devem permanecer sincronizadas:
 | `curriculo_enus.md` | Mesmo conteúdo traduzido para inglês |
 | `curriculo_executivo.md` | Versão resumida em português |
 | `curriculo_executivo_enus.md` | Versão resumida em inglês |
+| `curriculo_data_engineer_enus.md` | Perfil Data Engineer — inglês, completo |
+| `curriculo_executivo_data_engineer_enus.md` | Perfil Data Engineer — inglês, resumo |
 
-**Regra:** toda alteração em um arquivo deve ser refletida nos demais. A pasta `.cursor/` contém rules e skills que orientam o agente nesse fluxo de sincronização.
+**Regra:** alteração de narrativa no generalista fica no generalista. Alteração de narrativa no perfil Data Engineer fica no par inglês (completo → resumo). Fato novo (emprego, data, contato, formação) entra nos dois. A pasta `.cursor/` contém rules e skills que orientam o agente nesse fluxo.
 
 ---
 
@@ -85,6 +87,8 @@ curriculo-md-pdf-generator/
 ├── curriculo_enus.md          # Currículo completo (EN)
 ├── curriculo_executivo.md     # Versão resumida (PT)
 ├── curriculo_executivo_enus.md # Versão resumida (EN)
+├── curriculo_data_engineer_enus.md # Perfil Data Engineer (EN)
+├── curriculo_executivo_data_engineer_enus.md # Perfil Data Engineer, resumo (EN)
 ├── README.md
 ├── style.css                  # Estilos opcionais (não afeta PDF LaTeX)
 ├── gerar_pdf.py               # Script principal em Python

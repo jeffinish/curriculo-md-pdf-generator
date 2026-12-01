@@ -1,8 +1,8 @@
 ---
 name: sync-curriculo
 description: >-
-  Sincroniza alterações entre os 4 arquivos de currículo (curriculo.md,
-  curriculo_enus.md, curriculo_executivo.md, curriculo_executivo_enus.md).
+  Sincroniza os 4 currículos generalistas e o par Data Engineer em inglês
+  (curriculo_data_engineer_enus.md, curriculo_executivo_data_engineer_enus.md).
   Use ao editar, traduzir ou resumir qualquer arquivo curriculo*.md.
 ---
 
@@ -16,6 +16,10 @@ description: >-
 | `curriculo_enus.md` | Tradução EN do completo |
 | `curriculo_executivo.md` | Resumo PT |
 | `curriculo_executivo_enus.md` | Resumo EN |
+| `curriculo_data_engineer_enus.md` | Perfil Data Engineer — EN, completo |
+| `curriculo_executivo_data_engineer_enus.md` | Perfil Data Engineer — EN, resumo |
+
+O perfil Data Engineer não tem par em português. Narrativa (headline, summary, skills, bullets, projetos incluídos, títulos Clinical Data Engineer e Analytics Engineer) vive só nesse par. Não reescrever o generalista com ela, nem o perfil com Clinical Data Analyst ou Data Analyst II.
 
 ## Workflow
 
@@ -45,6 +49,15 @@ Determine qual arquivo foi editado e o tipo de alteração:
 **Mudança em `curriculo_executivo_enus.md`:**
 1. Refletir em `curriculo_executivo.md` (PT)
 2. Verificar consistência com `curriculo_enus.md`
+
+**Fato novo no generalista** (contato, data, empregador, formação, doutorado): conferir nos dois arquivos Data Engineer. Não copiar a narrativa.
+
+**Mudança em `curriculo_data_engineer_enus.md`:**
+1. Resumir em `curriculo_executivo_data_engineer_enus.md`
+2. Não propagar títulos nem bullets para o generalista
+
+**Mudança em `curriculo_executivo_data_engineer_enus.md`:**
+1. Não contradizer `curriculo_data_engineer_enus.md`
 
 ### 3. Regras de tradução EN
 
@@ -77,8 +90,8 @@ Versões executivas usam título com "Currículo Técnico" / "Technical Resume".
 
 ### 6. Checklist final
 
-- [ ] Contato idêntico nos 4 arquivos
-- [ ] `date` alinhado entre pares completo/executivo
+- [ ] Contato idêntico nos 4 generalistas e no par Data Engineer
+- [ ] `date` alinhado entre pares completo/executivo (o par Data Engineer pode ter data própria)
 - [ ] `scikit-learn` (não `sckit-learn`)
 - [ ] Status do doutorado consistente
 - [ ] Nenhum artefato de edição (ex.: `n+` em títulos)
