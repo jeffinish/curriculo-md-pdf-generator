@@ -1,5 +1,5 @@
 ---
-description: Sincronização dos 4 arquivos de currículo (PT/EN, completo/executivo)
+description: Sincronização dos currículos generalistas e do par Data Engineer em inglês
 globs: curriculo*.md
 alwaysApply: false
 ---
@@ -12,8 +12,14 @@ alwaysApply: false
 - `curriculo_enus.md` — mesmo conteúdo traduzido para inglês
 - `curriculo_executivo.md` — versão resumida em português
 - `curriculo_executivo_enus.md` — versão resumida em inglês
+- `curriculo_data_engineer_enus.md` — perfil Data Engineer, inglês, completo
+- `curriculo_executivo_data_engineer_enus.md` — perfil Data Engineer, inglês, resumo
 
-Ao editar qualquer um dos 4 arquivos, propagar a mudança nos demais conforme o fluxo:
+O perfil Data Engineer não volta para o generalista. Títulos desse par: Clinical Data Engineer e Analytics Engineer. No generalista permanecem Clinical Data Analyst e Data Analyst II.
+
+Fatos (contato, datas, empregadores, formação, doutorado) são conferidos nos dois pares. Narrativa do perfil (headline, summary, skills, bullets, projetos) fica nele.
+
+Ao editar um generalista, propagar a mudança nos demais generalistas conforme o fluxo:
 
 ```
 curriculo.md → curriculo_enus.md (traduzir)
@@ -23,8 +29,8 @@ curriculo_executivo.md → curriculo_executivo_enus.md (traduzir)
 
 ## Checklist obrigatório antes de finalizar
 
-1. Dados de contato (telefone, e-mail, LinkedIn, GitHub) idênticos em todos
-2. Campo `date` no front matter alinhado entre pares (completo vs executivo)
+1. Dados de contato (telefone, e-mail, LinkedIn, GitHub) idênticos em todos, inclusive no par Data Engineer
+2. Campo `date` no front matter alinhado dentro de cada par (completo vs executivo)
 3. Competências, experiências e projetos presentes no par PT/EN correspondente
 4. Usar `scikit-learn` (nunca `sckit-learn`)
 5. Versão executiva: mesmos fatos, texto condensado — não contradizer o completo
@@ -34,7 +40,8 @@ curriculo_executivo.md → curriculo_executivo_enus.md (traduzir)
 
 - Seção **Interesses**: omitida na versão executiva (aceitável para resumo)
 - Doutorado: se trancado, refletir em todas as versões; período e status devem ser consistentes
-- Títulos de cargo em inglês já estabelecidos: "Clinical Data Analyst", "Commercial Performance Supervisor", "Data Engineer", "Junior Business Intelligence Analyst"
+- Títulos no generalista: "Clinical Data Analyst", "Data Analyst II", "Commercial Performance Supervisor", "Data Engineer", "Junior Business Intelligence Analyst"
+- Títulos só no perfil Data Engineer: "Clinical Data Engineer", "Analytics Engineer"
 
 ## PDFs
 
